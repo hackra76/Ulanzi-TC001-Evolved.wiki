@@ -18,7 +18,7 @@ The onboard web server exposes several lightweight REST endpoints for status mon
   "transition_fx": 1,
   "active_app": 0,
   "app_name": "Clock",
-  "firmware_version": "2.4.0",
+  "firmware_version": "2.5.0",
   "temperature_in": 22.4,
   "humidity_in": 46.2,
   "battery_volts": 4.12,
@@ -199,6 +199,17 @@ The onboard web server exposes several lightweight REST endpoints for status mon
 - `POST /update`: Multipart binary file upload (`firmware.bin`)
 - `GET /api/ota/check`: Checks latest tag and download URL from GitHub Releases
 - `POST /api/ota/install`: Triggers background download and streaming flash from a provided asset URL
+
+## Remote Hardware Reboot API
+- **URL**: `POST /api/reboot` or `POST /reboot` (also supports `GET`)
+- **Response**: `application/json`
+```json
+{
+  "status": "rebooting",
+  "message": "ESP32 rebooting now..."
+}
+```
+*Initiates a graceful hardware restart 500 ms after flushing the HTTP 200 response.*
 
 ## Multi-Network Wi-Fi API
 - **URL**: `GET /api/wifi`

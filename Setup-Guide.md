@@ -34,3 +34,4 @@ For a native handheld experience, you can control and configure your clock direc
 2. Ensure your phone is connected to the same 2.4 GHz Wi-Fi network as the clock.
 3. Open the app — it automatically discovers your clock via mDNS (`ulanzi-tc001.local`) and connects instantly.
 4. Enjoy real-time 32×8 LED matrix mirroring, interactive finger pixel art studio, Android notification forwarding relay, Spotify / YouTube Music playback broadcasting, remote chronometer/Pomodoro controls, and 100% hardware configuration parity.
+
